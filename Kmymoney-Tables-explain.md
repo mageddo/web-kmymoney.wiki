@@ -2,3 +2,10 @@
 
 # kmmPrices
 Here are the symbols prices
+
+# kmmBalances
+That is a **view**, here are the transactions:
+
+* Buy
+* Sell
+* Symbols transactions
